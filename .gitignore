@@ -1,0 +1,5 @@
+outputs/
+research/
+*.pdb
+.vs/
+scan.txt
